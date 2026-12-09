@@ -1,0 +1,11 @@
+.env
+__pycache__/
+state/*.json
+state/*.jsonl
+state/brief.md
+SUBMISSION.md
+VIDEO_SCRIPT.md
+state/
+__pycache__/
+.env
+*.mp4
