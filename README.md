@@ -10,8 +10,8 @@ Built during **Long Tail: a CoinGecko API Hackathon on Solana** (Superteam
 Earn, 1–15 Dec 2026), **AI Agents** track. Paper only — Sentinel never signs
 or sends transactions.
 
-![Scan scores](screenshots/scan-scores.png)
-![Paper portfolio](screenshots/paper-pnl.png)
+![Scan scores](screenshots/scan-scores.svg)
+![Paper portfolio](screenshots/paper-pnl.svg)
 
 ## Why
 
